@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Xi Cheng’s ACCT 3112 course project at the University of Hong Kong.">
+  <title>Xi Cheng | ACCT 3112</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "DM Sans", system-ui, sans-serif;
+      color: #142923;
+      background: #f6f7f1;
+    }
+    body { margin: 0; }
+    main { width: min(42rem, calc(100% - 3rem)); margin: clamp(3rem, 12vh, 7rem) auto; }
+    h1, h2 { font-family: "Instrument Serif", Georgia, serif; font-weight: 500; letter-spacing: -.035em; }
+    h1 { margin: 0 0 .65rem; font-size: clamp(3rem, 10vw, 5.5rem); line-height: 1; }
+    h2 { margin: 0 0 .65rem; font-size: clamp(1.65rem, 5vw, 2.4rem); line-height: 1.2; }
+    p { margin: 0; line-height: 1.7; }
+    header { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.75rem; align-items: center; }
+    .portrait {
+      display: block;
+      width: clamp(6rem, 24vw, 10rem);
+      aspect-ratio: 3 / 4;
+      object-fit: cover;
+      border-radius: .45rem;
+    }
+    @media (max-width: 32rem) {
+      header { grid-template-columns: 1fr; gap: 1.1rem; }
+      .portrait { grid-row: 1; }
+    }
+    section { margin-top: 2.5rem; padding-top: 1.65rem; border-top: 1px solid #b6c3b8; }
+    a {
+      display: inline-block;
+      margin-top: 1rem;
+      color: #fff;
+      background: #215744;
+      padding: .6rem 1rem;
+      border-radius: .3rem;
+      text-underline-offset: .2em;
+    }
+    a:hover { background: #164030; }
+    a:focus-visible { outline: 3px solid #164030; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Xi Cheng</h1>
+        <p>I study at the University of Hong Kong. In ACCT 3112, I used R to study corporate innovation and stock returns.</p>
+      </div>
+      <img class="portrait" src="portrait.jpg" alt="Portrait of Xi Cheng" width="1280" height="2781">
+    </header>
+    <section aria-labelledby="project-title">
+      <h2 id="project-title">Corporate Innovation and Future Stock Returns</h2>
+      <p>Our group examined how patent grants and early citations relate to later market-adjusted stock returns.</p>
+      <a href="https://github.com/xic30725-dev/acct3112-final-project">View the final project on GitHub</a>
+    </section>
+  </main>
+</body>
+</html>
